@@ -31,8 +31,13 @@ export default function BookListScreen() {
             >
                 <Text style={{ fontSize: 18 }}>{item.title}</Text>
                 <Text>{item.author}</Text>
-                <Text style={{ marginTop: 5 }}>
-                Status: {item.isCheckedOut ? 'Checked Out' : 'Available'}
+                <Text
+                    style={{
+                        marginTop: 5,
+                        color: item.isCheckedOut ? 'red' : 'green'
+                    }}
+                    >
+                    {item.isCheckedOut ? 'Checked Out' : 'Available'}
                 </Text>
             </TouchableOpacity>
         )}
